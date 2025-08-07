@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/mastermaxx03/web-dashboard
+[submodule "backend/telemetry-service"]
+	path = backend/telemetry-service
+	url = https://github.com/elixir12345/telemetry-service
+[submodule "iot/SPP001"]
+	path = IOT/SPP001
+	url = https://github.com/tejaranganath123/SPP_PH1
